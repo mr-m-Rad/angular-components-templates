@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #c0bdc3;
+}
+
+main {
+  width: 80%;
+  margin: 3rem 10%;
+}
+
+#dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 85rem;
+  margin: 0 auto;
+}
+#dashboard > * {
+  min-width: 20rem;
+  display: flex;
+  justify-content: center;
+}
+@media (min-width: 1120px) {
+  #dashboard {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+}

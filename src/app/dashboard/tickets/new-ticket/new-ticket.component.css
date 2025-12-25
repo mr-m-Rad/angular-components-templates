@@ -1,0 +1,7 @@
+#new-ticket {
+  width: 15rem;
+}
+textarea {
+  max-width: 100%;
+  resize: none;
+}

@@ -1,0 +1,12 @@
+<div>
+  <ul>
+    @for (ticket of tickets; track ticket.id) {
+    <app-ticket [ticketInfo]="ticket" (complete)="onCompletion(ticket.id)" />
+    }@empty {
+    <p>No Tickets!</p>
+    }
+  </ul>
+</div>
+<article id="new-ticket">
+  <app-new-ticket (addTicket)="onAddTicket($event)" />
+</article>
